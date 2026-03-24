@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Swastika Rai - Resume</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #1e392f;
+            --text-dark: #222222;
+            --text-light: #555555;
+            --gray: #e0e0e0;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            color: var(--text-dark);
+            line-height: 1.5;
+            margin: 0;
+            padding: 0;
+            background: #f0f0f0;
+            display: flex;
+            justify-content: center;
+        }
+        .resume-container {
+            width: 800px;
+            background: #fff;
+            padding: 50px;
+            margin: 40px 0;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        header {
+            text-align: center;
+            border-bottom: 2px solid var(--primary);
+            padding-bottom: 20px;
+            margin-bottom: 20px;
+        }
+        h1 {
+            margin: 0;
+            font-size: 32px;
+            color: var(--primary);
+            letter-spacing: -0.05em;
+        }
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin-top: 10px;
+            font-size: 14px;
+        }
+        .contact-info a {
+            color: var(--primary);
+            text-decoration: none;
+        }
+        section {
+            margin-bottom: 25px;
+        }
+        h2 {
+            font-size: 18px;
+            color: var(--primary);
+            border-bottom: 1px solid var(--gray);
+            padding-bottom: 5px;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+        .item {
+            margin-bottom: 15px;
+        }
+        .item-header {
+            display: flex;
+            justify-content: space-between;
+            font-weight: 600;
+            margin-bottom: 5px;
+        }
+        .item-sub {
+            font-weight: 500;
+            font-style: italic;
+            color: var(--text-light);
+            margin-bottom: 5px;
+        }
+        ul {
+            margin: 0;
+            padding-left: 20px;
+            font-size: 14px;
+        }
+        li {
+            margin-bottom: 5px;
+        }
+        .skills-grid {
+            display: grid;
+            grid-template-columns: 1fr 3fr;
+            row-gap: 8px;
+            font-size: 14px;
+        }
+        .skills-grid strong {
+            color: var(--primary);
+        }
+        .reveal { opacity: 0; transform: translateY(20px); transition: all 0.8s ease; }
+        .reveal.active { opacity: 1; transform: translateY(0); }
+        .reveal-delay-1 { transition-delay: 0.1s; }
+        .reveal-delay-2 { transition-delay: 0.2s; }
+        .reveal-delay-3 { transition-delay: 0.3s; }
+        @media print {
+            body { background: #fff; margin: 0; }
+            .resume-container { box-shadow: none; margin: 0; padding: 0; width: 100%; }
+            .reveal { opacity: 1 !important; transform: none !important; transition: none !important; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="resume-container reveal">
+    <header class="reveal reveal-delay-1">
+        <h1>Swastika Rai</h1>
+        <div class="contact-info">
+            <span>Email: <a href="mailto:swastikarai2005@gmail.com">swastikarai2005@gmail.com</a></span>
+            <span>Mobile: +91-6009038386</span>
+            <span>LinkedIn: <a href="https://www.linkedin.com/in/swastikarai/" target="_blank">in/swastikarai</a></span>
+            <span>GitHub: <a href="https://github.com/swastikarai0" target="_blank">swastikarai0</a></span>
+        </div>
+    </header>
+
+    <section class="reveal reveal-delay-2">
+        <h2>Skills</h2>
+        <div class="skills-grid">
+            <strong>Languages:</strong>
+            <span>C++, JavaScript, C, PHP, SQL</span>
+            
+            <strong>Frameworks:</strong>
+            <span>HTML & CSS, React.js, Express.js, Node.js, Bootstrap</span>
+            
+            <strong>Tools/Platforms:</strong>
+            <span>MySQL, MongoDB, Git, GitHub, GitHub Actions, Postman, Chrome DevTools</span>
+            
+            <strong>Soft Skills:</strong>
+            <span>Problem-Solving, Team Collaboration, Adaptability, AI Tool Utilization</span>
+        </div>
+    </section>
+
+    <section class="reveal reveal-delay-2">
+        <h2>Internship</h2>
+        <div class="item">
+            <div class="item-header">
+                <span>Edunet Foundation – AICTE</span>
+                <span>Feb 2025 - Mar 2025</span>
+            </div>
+            <div class="item-sub">Software Development Engineer Intern</div>
+            <ul>
+                <li>Completed an AICTE-approved internship and developed "Tomato", a full-stack food delivery web application.</li>
+                <li>Implemented user authentication, restaurant search, order tracking, and Google Maps–based location services.</li>
+                <li>Optimized database performance by 30% and successfully deployed the application on AWS.</li>
+                <li><strong>Tech Stack:</strong> React.js, Node.js, Express.js, MongoDB, Google Maps API, AWS</li>
+            </ul>
+        </div>
+    </section>
+
+    <section class="reveal reveal-delay-2">
+        <h2>Projects</h2>
+        <div class="item">
+            <div class="item-header">
+                <span>E-Commerce Website – FullStack Development</span>
+                <span>April 2024</span>
+            </div>
+            <ul>
+                <li>Developed a fully functional e-commerce platform using modern web technologies.</li>
+                <li>Implemented secure user authentication, product listings, cart features, and payment gateway integration.</li>
+                <li>Handled version control with GitHub.</li>
+                <li><strong>Tech Stack:</strong> React.js, Node.js, Express.js, MySQL, REST APIs</li>
+            </ul>
+        </div>
+        <div class="item">
+            <div class="item-header">
+                <span>Real-Time Chat Application – Full Stack Messaging App</span>
+                <span>October 2024</span>
+            </div>
+            <ul>
+                <li>Built a responsive, real-time chat app enabling instant messaging and media sharing using Socket.io.</li>
+                <li>Implemented secure login with MongoDB-based user authentication and designed a responsive UI.</li>
+                <li><strong>Tech Stack:</strong> React.js, Node.js, Socket.io, MongoDB</li>
+            </ul>
+        </div>
+    </section>
+
+    <section class="reveal reveal-delay-2">
+        <h2>Education</h2>
+        <div class="item">
+            <div class="item-header">
+                <span>Lovely Professional University</span>
+                <span>Since August 2023</span>
+            </div>
+            <div class="item-sub">Bachelor of Technology - Computer Science and Engineering | CGPA: 7.06</div>
+            <div style="font-size: 13px; color: var(--text-light);">Punjab, India</div>
+        </div>
+        <div class="item" style="margin-top: 10px;">
+            <div class="item-header">
+                <span>St. Anthony’s Higher Secondary School</span>
+                <span>April 2021 – Mar 2023</span>
+            </div>
+            <div class="item-sub">Intermediate | Percentage: 83.6%</div>
+            <div style="font-size: 13px; color: var(--text-light);">Shillong, Meghalaya</div>
+        </div>
+        <div class="item" style="margin-top: 10px;">
+            <div class="item-header">
+                <span>St. Xavier’s School</span>
+                <span>April 2019 - March 2020</span>
+            </div>
+            <div class="item-sub">Matriculation | Percentage: 90.0%</div>
+            <div style="font-size: 13px; color: var(--text-light);">Tura, Meghalaya</div>
+        </div>
+    </section>
+
+    <section>
+        <h2>Certificates & Achievements</h2>
+        <ul>
+            <li><strong>2nd Runner-Up in One India (April 2025):</strong> Represented Himachal Pradesh, promoted regional culture and heritage.</li>
+            <li><strong>3rd position in Intra-Department Debate (Sept 2025):</strong> Showcased skills within the Department of Computer Science.</li>
+            <li><strong>Certificate:</strong> <a href="cpp.jpg.pdf" target="_blank" style="color: var(--primary); text-decoration: none;">Object-Oriented C++: Inheritance and Encapsulation</a> (June 2025)</li>
+            <li><strong>Certificate:</strong> <a href="master_ai.jpg.jpeg" target="_blank" style="color: var(--primary); text-decoration: none;">Master Generative AI & Generative AI Tools</a> (August 2025)</li>
+            <li><strong>Certificate:</strong> <a href="cloud.jpg.pdf" target="_blank" style="color: var(--primary); text-decoration: none;">NPTEL Certificate on Cloud Computing</a> (March 2025)</li>
+        </ul>
+    </section>
+</div>
+
+<script>
+    window.onload = function() {
+        // Handle print logic
+        const urlParams = new URLSearchParams(window.location.search);
+        if (urlParams.get('print') === '1') {
+            window.print();
+        }
+        
+        // Handle animations
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if(entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, { threshold: 0.1 });
+        
+        document.querySelectorAll('.reveal').forEach(el => {
+            observer.observe(el);
+        });
+    }
+</script>
+</body>
+</html>
